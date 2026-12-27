@@ -1,4 +1,4 @@
-![Wrangler Deck：群马各有其性，执缰者一人](docs/images/banner.png)
+![Wrangler Deck：群马各有其性，执缰者一人](docs/images/banner.webp)
 
 # Wrangler Deck
 
@@ -8,7 +8,7 @@ AI 越来越多，每个都有自己的账号、额度、工具和规矩。Wrang
 
 [下载最新版](https://github.com/majinbuu-code/wrangler-deck/releases/latest) · [使用说明](docs/guide.md) · [品牌故事](品牌故事.md)
 
-![首页：两个应用的额度和今日用量](docs/images/home.png)
+![首页：两个应用的额度和今日用量](docs/images/home.webp)
 
 > 截图里的账号、会话和数字都是编的，来自自带的演示版。
 
@@ -24,14 +24,14 @@ AI 越来越多，每个都有自己的账号、额度、工具和规矩。Wrang
 
 | | |
 |---|---|
-| ![会话：每一轮的步骤](docs/images/sessions.png)<br>**会话**：展开就能看到每一步，没成功的带上报错 | ![用量统计：近 30 天](docs/images/costs.png)<br>**用量统计**：费用、请求数、token 和缓存命中 |
-| ![账号页](docs/images/accounts.png)<br>**账号**：额度条上的竖线是时间走到的位置 | ![方案页](docs/images/schemes.png)<br>**方案**：一套提示词、MCP 和技能，一键切换 |
-| ![体检页](docs/images/checkup.png)<br>**体检**：版本、重复安装和后台残留 | ![提示词页](docs/images/prompts.png)<br>**提示词**：写一次，选给哪个软件用 |
-| ![速度页](docs/images/speed.png)<br>**速度**：输出速度和首字时间 | ![深色模式的首页](docs/images/home-dark.png)<br>**深色模式**：跟着系统走 |
+| ![会话：每一轮的步骤](docs/images/sessions.webp)<br>**会话**：展开就能看到每一步，没成功的带上报错 | ![用量统计：近 30 天](docs/images/costs.webp)<br>**用量统计**：费用、请求数、token 和缓存命中 |
+| ![账号页](docs/images/accounts.webp)<br>**账号**：额度条上的竖线是时间走到的位置 | ![方案页](docs/images/schemes.webp)<br>**方案**：一套提示词、MCP 和技能，一键切换 |
+| ![体检页](docs/images/checkup.webp)<br>**体检**：版本、重复安装和后台残留 | ![提示词页](docs/images/prompts.webp)<br>**提示词**：写一次，选给哪个软件用 |
+| ![速度页](docs/images/speed.webp)<br>**速度**：输出速度和首字时间 | ![深色模式的首页](docs/images/home-dark.webp)<br>**深色模式**：跟着系统走 |
 
 菜单栏里也能直接看额度：
 
-<img src="docs/images/menubar.png" width="620" alt="菜单栏面板，浅色和深色">
+<img src="docs/images/menubar.webp" width="620" alt="菜单栏面板，浅色和深色">
 
 ## 安装
 
