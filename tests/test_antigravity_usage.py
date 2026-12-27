@@ -1,9 +1,10 @@
-"""Antigravity 今日用量测试：只用临时的假数据库。运行：python3 test_antigravity_usage.py"""
+"""Antigravity 今日用量测试：只用临时的假数据库。运行：python3 tests/test_antigravity_usage.py"""
 import os, sqlite3, sys, tempfile, time, unittest
 from pathlib import Path
 from unittest import mock
 
 sys.dont_write_bytecode = True
+import setup_path
 import antigravity as G, antigravity_usage as U
 
 

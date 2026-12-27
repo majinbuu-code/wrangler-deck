@@ -1,8 +1,9 @@
-"""自动退出和重开的测试：只操作测试自己启动的假应用。运行：python3 test_apps.py"""
+"""自动退出和重开的测试：只操作测试自己启动的假应用。运行：python3 tests/test_apps.py"""
 import subprocess, sys, tempfile, time, unittest
 from unittest import mock
 
 sys.dont_write_bytecode = True
+import setup_path
 import apps as P
 from accounts import AccountError
 

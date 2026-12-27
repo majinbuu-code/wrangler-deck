@@ -1,10 +1,11 @@
-"""速度和首字时间测试：只用临时的假记录。运行：python3 test_speed.py"""
+"""速度和首字时间测试：只用临时的假记录。运行：python3 tests/test_speed.py"""
 import json, os, sys, tempfile, time, unittest
 from datetime import datetime, timezone
 from pathlib import Path
 from unittest import mock
 
 sys.dont_write_bytecode = True
+import setup_path
 import antigravity as G, antigravity_usage as U, speed as V
 from test_antigravity_usage import f, gen
 

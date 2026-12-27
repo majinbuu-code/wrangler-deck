@@ -1,9 +1,10 @@
-"""会话搜索测试：用临时记录，不读真实会话。运行：python3 test_search.py"""
+"""会话搜索测试：用临时记录，不读真实会话。运行：python3 tests/test_search.py"""
 import json, os, subprocess, sys, tempfile, time, unittest
 from pathlib import Path
 from unittest import mock
 
 sys.dont_write_bytecode = True
+import setup_path
 import search as Q
 import server as V
 

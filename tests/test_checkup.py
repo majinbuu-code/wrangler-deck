@@ -1,9 +1,10 @@
-"""体检测试：进程和软件都是编的，不碰真实的。运行：python3 test_checkup.py"""
+"""体检测试：进程和软件都是编的，不碰真实的。运行：python3 tests/test_checkup.py"""
 import json, os, plistlib, subprocess, sys, tempfile, time, unittest
 from pathlib import Path
 from unittest import mock
 
 sys.dont_write_bytecode = True
+import setup_path
 import accounts as A, apps as P, checkup as K
 
 APP, NEW = "/Applications/Codex.app", "/Applications/ChatGPT.app"

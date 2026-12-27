@@ -1,9 +1,10 @@
-"""开关测试：在临时目录里用真正的 codex 命令改假配置，不碰真实配置。运行：python3 test_tools.py"""
+"""开关测试：在临时目录里用真正的 codex 命令改假配置，不碰真实配置。运行：python3 tests/test_tools.py"""
 import os, sys, tempfile, unittest
 from pathlib import Path
 from unittest import mock
 
 sys.dont_write_bytecode = True
+import setup_path
 import accounts as A, tools as T
 
 BASE = '''# 我的注释要保留

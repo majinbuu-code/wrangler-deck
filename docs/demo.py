@@ -17,7 +17,7 @@ os.environ.update(HOME=str(HOME), CODEX_HOME=str(CODEX), TOOLBOX_STORE=str(STORE
 shift = round((16 - time.gmtime().tm_hour - time.gmtime().tm_min / 60 + 12) % 24 - 12)
 os.environ["TZ"] = f"DEMO{-shift:+d}"; time.tzset()
 sys.dont_write_bytecode = True
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "toolbox"))
 R, NOW = random.Random(9), time.time()
 FIELDS = ("input_tokens", "cached_input_tokens", "output_tokens")
 PROJECTS = ("天气小程序", "个人博客", "读书笔记", "旅行地图")

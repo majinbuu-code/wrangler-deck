@@ -279,7 +279,7 @@ def write(path, data):
 
 def main():
     a = argparse.ArgumentParser()
-    a.add_argument("--out", default=str(Path(__file__).resolve().parent.parent))
+    a.add_argument("--out", default=str(Path(__file__).resolve().parents[2]))
     a.add_argument("--limit", type=int)
     a = a.parse_args()
     out = Path(a.out)

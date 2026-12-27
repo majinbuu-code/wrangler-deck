@@ -1,9 +1,10 @@
-"""提示词测试：只操作临时文件夹，不碰真实文件。运行：python3 test_prompts.py"""
+"""提示词测试：只操作临时文件夹，不碰真实文件。运行：python3 tests/test_prompts.py"""
 import os, sys, tempfile, unittest
 from pathlib import Path
 from unittest import mock
 
 sys.dont_write_bytecode = True
+import setup_path
 import accounts as A, prompts as M
 
 
@@ -128,4 +129,5 @@ class Prompts(unittest.TestCase):
         self.assertEqual(self.backups(), ["2", "3", "4"])
 
 
-unittest.main()
+if __name__ == "__main__":
+    unittest.main()

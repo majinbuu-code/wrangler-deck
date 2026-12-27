@@ -1,9 +1,10 @@
-"""会话步骤测试：用编的记录，不读真实会话。运行：python3 test_steps.py"""
+"""会话步骤测试：用编的记录，不读真实会话。运行：python3 tests/test_steps.py"""
 import json, os, stat, subprocess, sys, tempfile, unittest
 from pathlib import Path
 from unittest import mock
 
 sys.dont_write_bytecode = True
+import setup_path
 import accounts as A, antigravity as G, apps as P, server as V, sessions as S, steps as D
 
 TID, OLD = "01a00000-0000-7000-8000-000000000001", "01a00000-0000-7000-8000-000000000002"

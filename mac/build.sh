@@ -4,8 +4,8 @@ set -eu
 root=${0:A:h:h}; out=${1:?请指定输出文件夹}; app="$out/Wrangler Deck.app"; tmp=$(mktemp -d); trap 'rm -rf "$tmp"' EXIT
 [[ -e "$app" ]] && { print "已经存在：$app"; exit 1 }
 c="$app/Contents"; mkdir -p "$c/MacOS" "$c/Resources/toolbox"
-for f in "$root"/*.py; do [[ ${f:t} == test_* ]] || cp "$f" "$c/Resources/toolbox/"; done
-cp -R "$root/web" "$c/Resources/toolbox/web"
+cp "$root"/toolbox/*.py "$c/Resources/toolbox/"
+cp -R "$root/toolbox/web" "$c/Resources/toolbox/web"
 swiftc -O -swift-version 5 -parse-as-library -target "$(uname -m)-apple-macosx14.0" "$root/mac/AIToolbox.swift" -o "$c/MacOS/AIToolbox"
 /usr/bin/swift "$root/mac/icon.swift" "$root/mac/icon.png" "$root/mac/icon-small.png" "$tmp/icon.iconset"
 iconutil -c icns "$tmp/icon.iconset" -o "$c/Resources/icon.icns"

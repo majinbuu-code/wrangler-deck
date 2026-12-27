@@ -1,10 +1,11 @@
-"""费用测试。期望值按官方价格手算。运行：python3 test_costs.py"""
+"""费用测试。期望值按官方价格手算。运行：python3 tests/test_costs.py"""
 import json, os, sqlite3, sys, tempfile, unittest
 from datetime import datetime
 from pathlib import Path
 from unittest import mock
 
 sys.dont_write_bytecode = True
+import setup_path
 import accounts as A, claude_usage as K, ccswitch as X, costs as C, server as V, speed as P, stats as T
 
 DAY = "2026-12-26"

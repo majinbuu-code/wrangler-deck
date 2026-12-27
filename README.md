@@ -58,7 +58,7 @@ mkdir -p ~/Desktop/wrangler-build
 wrangler-deck/mac/build.sh ~/Desktop/wrangler-build
 ```
 
-不想装成软件，也可以直接运行 `python3 server.py`，再打开 <http://127.0.0.1:4517>。
+不想装成软件，也可以直接运行 `python3 toolbox/server.py`，再打开 <http://127.0.0.1:4517>。
 
 ### 先看看样子
 
@@ -66,6 +66,21 @@ wrangler-deck/mac/build.sh ~/Desktop/wrangler-build
 
 ```bash
 python3 docs/demo.py
+```
+
+### 文件夹里是什么
+
+| 文件夹 | 内容 |
+|---|---|
+| `toolbox/` | 软件本体。`server.py` 是入口，其他 Python 文件各管一项功能；`web/` 是界面 |
+| `mac/` | 菜单栏软件的外壳和编译脚本 |
+| `tests/` | 自动测试，只用假数据，不会装进软件 |
+| `docs/` | 使用说明、图片和演示版 |
+
+运行全部测试：
+
+```bash
+python3 -m unittest discover -s tests
 ```
 
 ## 你的数据
@@ -86,7 +101,7 @@ python3 docs/demo.py
 ## 感谢
 
 - [Cockpit Tools](https://github.com/jlcodes99/cockpit-tools)：换号时先退出、换完再打开，以及多开窗口的思路。
-- [CC Switch](https://github.com/farion1231/cc-switch)：用量统计页的布局，以及 `web/img/ai/` 里的图标（MIT）。
+- [CC Switch](https://github.com/farion1231/cc-switch)：用量统计页的布局，以及 `toolbox/web/img/ai/` 里的图标（MIT）。
 
 插图由 AI 生成，代码是和 Claude 一起写的。
 
@@ -98,4 +113,4 @@ Wrangler Deck 与 OpenAI、Google、Anthropic 没有关系，也没有得到它�
 
 代码采用 [MIT 许可证](LICENSE)：可以自由使用、修改和再发布，但要保留版权声明和许可证原文。
 
-有两处例外：`web/img/ai/` 里的图标来自 CC Switch，按[它自己的 MIT 许可](web/img/ai/LICENSE)使用；各公司的名称、标志和软件图标（包括 `web/img/app-*.png`）不在本许可范围内。
+有两处例外：`toolbox/web/img/ai/` 里的图标来自 CC Switch，按[它自己的 MIT 许可](toolbox/web/img/ai/LICENSE)使用；各公司的名称、标志和软件图标（包括 `toolbox/web/img/app-*.png`）不在本许可范围内。

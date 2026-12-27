@@ -1,9 +1,10 @@
-"""方案测试：用真正的 codex 和 agy 命令，但只操作临时文件夹。运行：python3 test_schemes.py"""
+"""方案测试：用真正的 codex 和 agy 命令，但只操作临时文件夹。运行：python3 tests/test_schemes.py"""
 import json, os, sys, tempfile, unittest
 from pathlib import Path
 from unittest import mock
 
 sys.dont_write_bytecode = True
+import setup_path
 import accounts as A, antigravity as G, antigravity_tools as Y, apps as P, prompts as M, schemes as Z, tools as T
 
 CONFIG = 'model = "m" # 注释\n\n[mcp_servers.one]\ncommand = "one"\nargs = ["秘密"]\n\n[mcp_servers.two]\ncommand = "two"\nenabled = false\n'

@@ -1,9 +1,10 @@
-"""另开窗口的测试：只用临时目录、假账号和测试自己编译的假应用，不碰真实 Codex。运行：python3 test_windows.py"""
+"""另开窗口的测试：只用临时目录、假账号和测试自己编译的假应用，不碰真实 Codex。运行：python3 tests/test_windows.py"""
 import json, os, shutil, signal, sqlite3, stat, subprocess, sys, tempfile, threading, time, unittest
 from pathlib import Path
 from unittest import mock
 
 sys.dont_write_bytecode = True
+import setup_path
 os.environ.pop("TOOLBOX_WINDOW", None)
 import accounts as A
 import apps as P

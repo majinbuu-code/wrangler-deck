@@ -1,9 +1,10 @@
-"""Antigravity 工具开关测试：用真正的 agy 命令，但只操作临时文件夹。运行：python3 test_antigravity_tools.py"""
+"""Antigravity 工具开关测试：用真正的 agy 命令，但只操作临时文件夹。运行：python3 tests/test_antigravity_tools.py"""
 import json, os, sys, tempfile, unittest
 from pathlib import Path
 from unittest import mock
 
 sys.dont_write_bytecode = True
+import setup_path
 import accounts as A, antigravity as G, antigravity_accounts as X, antigravity_tools as Y
 
 MCP = {"mcpServers": {"a b": {"command": "/x/run", "args": ["SECRET"], "env": {"K": "SECRET"}, "zz": 1}, "web": {"serverUrl": "https://e.com/m?key=SECRET", "disabled": True}}, "other": 5}

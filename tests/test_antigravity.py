@@ -1,9 +1,10 @@
-"""Antigravity 只读测试：用临时的假数据库和假 agy，不碰真实数据。运行：python3 test_antigravity.py"""
+"""Antigravity 只读测试：用临时的假数据库和假 agy，不碰真实数据。运行：python3 tests/test_antigravity.py"""
 import json, os, sqlite3, stat, sys, tempfile, unittest
 from pathlib import Path
 from unittest import mock
 
 sys.dont_write_bytecode = True
+import setup_path
 import accounts as A, antigravity as G
 
 ID = lambda n: f"00000000-0000-0000-0000-{n:012d}"

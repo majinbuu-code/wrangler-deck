@@ -1,9 +1,10 @@
-"""菜单栏额度和提醒测试：用假数据，不启动 agy。运行：python3 test_watch.py"""
+"""菜单栏额度和提醒测试：用假数据，不启动 agy。运行：python3 tests/test_watch.py"""
 import sys, tempfile, time, unittest
 from pathlib import Path
 from unittest import mock
 
 sys.dont_write_bytecode = True
+import setup_path
 import accounts as A, antigravity as G, watch as H
 
 
@@ -96,4 +97,5 @@ class Watch(unittest.TestCase):
             H._failed["t"] -= 301; H.antigravity(); self.assertEqual(len(n), 3)
 
 
-unittest.main()
+if __name__ == "__main__":
+    unittest.main()

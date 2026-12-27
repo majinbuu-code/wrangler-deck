@@ -1,9 +1,10 @@
-"""Antigravity 换号测试：用真正的 security 命令，但只操作临时建的假钥匙串和假文件。运行：python3 test_antigravity_accounts.py"""
+"""Antigravity 换号测试：用真正的 security 命令，但只操作临时建的假钥匙串和假文件。运行：python3 tests/test_antigravity_accounts.py"""
 import json, os, sqlite3, subprocess, sys, tempfile, threading, time, unittest
 from pathlib import Path
 from unittest import mock
 
 sys.dont_write_bytecode = True
+import setup_path
 import accounts as A, antigravity as G, antigravity_accounts as X
 
 

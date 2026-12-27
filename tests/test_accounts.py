@@ -1,9 +1,10 @@
-"""换号测试：只用临时目录和假账号，不碰真实登录。运行：python3 test_accounts.py"""
+"""换号测试：只用临时目录和假账号，不碰真实登录。运行：python3 tests/test_accounts.py"""
 import base64, fcntl, json, os, stat, sys, tempfile, time, unittest
 from pathlib import Path
 from unittest import mock
 
 sys.dont_write_bytecode = True
+import setup_path
 import accounts as A
 
 

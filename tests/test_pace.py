@@ -1,10 +1,11 @@
-"""额度节奏测试：用编的数字，不读真实记录。运行：python3 test_pace.py"""
+"""额度节奏测试：用编的数字，不读真实记录。运行：python3 tests/test_pace.py"""
 import json, sys, tempfile, unittest
 from datetime import datetime, timezone
 from pathlib import Path
 from unittest import mock
 
 sys.dont_write_bytecode = True
+import setup_path
 import pace as T, server as V
 
 NOW = 1_800_000_000
