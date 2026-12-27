@@ -94,4 +94,8 @@ python3 docs/demo.py
 
 Wrangler Deck 与 OpenAI、Google、Anthropic 没有关系，也没有得到它们的认可。Codex、ChatGPT、Antigravity、Claude 等名称和标志归各自的公司所有，这里只用来说明管理的是哪个软件。
 
-代码可以看，但还没有选定开源许可证；复制、修改或再发布之前，请先联系作者。`web/img/ai/` 里的图标按它自己的 MIT 许可使用。
+## 许可证
+
+代码采用 [MIT 许可证](LICENSE)：可以自由使用、修改和再发布，但要保留版权声明和许可证原文。
+
+有两处例外：`web/img/ai/` 里的图标来自 CC Switch，按[它自己的 MIT 许可](web/img/ai/LICENSE)使用；各公司的名称、标志和软件图标（包括 `web/img/app-*.png`）不在本许可范围内。
